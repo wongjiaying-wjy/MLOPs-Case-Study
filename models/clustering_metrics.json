@@ -1,0 +1,89 @@
+{
+  "selected_model": "K-Means (k=5)",
+  "best_k": 5,
+  "silhouette": 0.6807,
+  "k_search": [
+    {
+      "k": 2,
+      "inertia": 610.58,
+      "silhouette": 0.3743
+    },
+    {
+      "k": 3,
+      "inertia": 382.83,
+      "silhouette": 0.4773
+    },
+    {
+      "k": 4,
+      "inertia": 193.91,
+      "silhouette": 0.5807
+    },
+    {
+      "k": 5,
+      "inertia": 74.31,
+      "silhouette": 0.6807
+    },
+    {
+      "k": 6,
+      "inertia": 66.32,
+      "silhouette": 0.6242
+    },
+    {
+      "k": 7,
+      "inertia": 58.79,
+      "silhouette": 0.5325
+    },
+    {
+      "k": 8,
+      "inertia": 51.7,
+      "silhouette": 0.48
+    },
+    {
+      "k": 9,
+      "inertia": 47.17,
+      "silhouette": 0.4748
+    },
+    {
+      "k": 10,
+      "inertia": 43.36,
+      "silhouette": 0.4327
+    }
+  ],
+  "clusters": [
+    {
+      "cluster": 0,
+      "name": "Low income, low spending",
+      "customers": 90,
+      "mean_income": 28.1,
+      "mean_spending": 21.2
+    },
+    {
+      "cluster": 1,
+      "name": "Medium income, medium spending",
+      "customers": 142,
+      "mean_income": 60.0,
+      "mean_spending": 49.6
+    },
+    {
+      "cluster": 2,
+      "name": "High income, low spending",
+      "customers": 90,
+      "mean_income": 96.2,
+      "mean_spending": 20.7
+    },
+    {
+      "cluster": 3,
+      "name": "High income, high spending",
+      "customers": 88,
+      "mean_income": 97.0,
+      "mean_spending": 83.0
+    },
+    {
+      "cluster": 4,
+      "name": "Low income, high spending",
+      "customers": 90,
+      "mean_income": 27.9,
+      "mean_spending": 80.6
+    }
+  ]
+}

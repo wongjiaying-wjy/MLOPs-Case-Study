@@ -1,0 +1,17 @@
+{
+  "selected_model": "Random Forest",
+  "candidates": {
+    "Linear Regression": {
+      "cv_rmse": 0.7205,
+      "mae": 0.5336,
+      "rmse": 0.7455,
+      "r2": 0.5759
+    },
+    "Random Forest": {
+      "cv_rmse": 0.5112,
+      "mae": 0.3298,
+      "rmse": 0.5076,
+      "r2": 0.8034
+    }
+  }
+}
