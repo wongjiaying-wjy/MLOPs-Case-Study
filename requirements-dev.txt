@@ -1,0 +1,7 @@
+# Extra packages for TRAINING and TESTING only.
+# They are kept apart so the Docker images and the cloud app stay smaller.
+-r requirements.txt
+httpx2==2.18.1
+mlflow==3.19.0
+pytest==9.2.0
+ruff==0.17.8

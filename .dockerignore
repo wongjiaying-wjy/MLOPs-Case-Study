@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+mlflow.db
+mlruns
+docs
+tests
+.env
+.streamlit/secrets.toml

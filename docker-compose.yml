@@ -1,0 +1,21 @@
+# Start both services with one command: docker compose up --build
+services:
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    ports:
+      - "8000:8000"
+
+  app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.app
+    ports:
+      - "8501:8501"
+    environment:
+      # Inside Docker, one service reaches another by its name ("api"), not localhost.
+      API_URL: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
